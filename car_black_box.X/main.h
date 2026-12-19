@@ -1,0 +1,20 @@
+/* 
+ * File:   main.h
+ * Author: lenovo
+ *
+ * Created on 19 December, 2026, 3:08 PM
+ */
+
+#ifndef MAIN_H
+#define MAIN_H
+
+/* Function Declaraions */
+void give_password (unsigned char key);
+void display_the_event (unsigned char key);
+void display_menu (unsigned char key);
+void store_event (unsigned int count);
+void log_fun (unsigned short count, unsigned short limit);
+
+#endif
+
+
